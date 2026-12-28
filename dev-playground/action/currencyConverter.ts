@@ -5,7 +5,7 @@ import { UserRole } from '../UserRole';
 
 export const currencyConverterAction = ActionBuilder.buildV1({
     comment: "Convert currency with real-time exchange rates.",
-    handler: "https://api.exchangerate.host/convert",
+    handler: "https://allratestoday.com/api/compat/exchangerate-host/convert",
     definitionType: gql`
         type Query {
             currencyConverter(CurrencyInfo: ConvertCurrencyInputParams!): ConvertedCurrency
